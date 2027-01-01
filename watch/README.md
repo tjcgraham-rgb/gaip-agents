@@ -5,8 +5,8 @@ authentication or prices since you last looked, with dated receipts for each cha
 
 About GAIP: GAIP, the Governed Agentic Intelligence Platform, keeps an independent, dated record of what AI agents, MCP servers and online shops publish, and answers questions about that record with signed receipts. Free, read-only, no key; facts at a stated time, never an assessment. What it answers, by who asks: https://www.gaipagents.com/v1/free/map.
 
-GAIP reads public agents and MCP servers about daily and keeps a hash-chained record of what each one
-published. This action asks that record one question from your own pipeline: has anything my agent depends on
+GAIP keeps a hash-chained record of what public AI agents and MCP servers published. Most are read rarely, so
+look at the date of the last reading. This action asks that record one question from your own pipeline: has anything my agent depends on
 changed since the last run, and is it the kind of change I have to act on? Free, no account, no API key, no
 email. Facts, never a verdict: a changed tool list is not a sign of wrongdoing; the decision stays with you.
 
